@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Touchdown | Soft Landings for Rough Jira Tickets</title>
+    <meta
+      name="description"
+      content="Touchdown brings your local code context into Jira stories so you can clarify requirements, preview impact, and prepare sharper Copilot prompts."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">T</span>
+          <span>Touchdown</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="download.html">Download</a>
+          <a href="terms.html">TOS</a>
+          <a href="privacy.html">PP</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero panel">
+          <div class="hero-copy">
+            <p class="eyebrow">AI pair-programming for ticket triage</p>
+            <h1>Soft landings for rough Jira tickets.</h1>
+            <p class="hero-text">
+              Touchdown brings your local code context into the story so you can
+              clarify vague requirements, preview code impact, and generate the
+              exact prompt your Copilot needs.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="download.html">Download Touchdown</a>
+              <a class="button button-secondary" href="#how-it-works">See How It Works</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <p class="terminal-title">Ticket → Context → Prompt</p>
+            <pre><code>Jira issue: &quot;Refactor order assignment flow&quot;
+
+Touchdown analysis
+- Finds impacted services and tests
+- Highlights uncertain acceptance criteria
+- Drafts a Copilot-ready prompt
+
+Suggested prompt
+&quot;Update order assignment to handle split shipments,
+preserve existing retry logic, and add regression tests
+for delayed warehouse responses.&quot;</code></pre>
+          </div>
+        </section>
+
+        <section class="feature-grid" id="how-it-works">
+          <article class="panel feature-card">
+            <p class="feature-kicker">Clarify</p>
+            <h2>Turn vague tickets into concrete tasks</h2>
+            <p>
+              Touchdown reads the Jira story against your local project context
+              and surfaces missing assumptions, hidden dependencies, and likely
+              edge cases before you start coding.
+            </p>
+          </article>
+
+          <article class="panel feature-card">
+            <p class="feature-kicker">Preview</p>
+            <h2>See likely code impact before editing</h2>
+            <p>
+              It maps the story to nearby files, call paths, and test surfaces
+              so you can estimate the blast radius and avoid accidental regressions.
+            </p>
+          </article>
+
+          <article class="panel feature-card">
+            <p class="feature-kicker">Prepare</p>
+            <h2>Generate sharper prompts for Copilot</h2>
+            <p>
+              Touchdown packages requirements, constraints, and relevant code
+              context into prompts that help Copilot produce more usable first passes.
+            </p>
+          </article>
+        </section>
+
+        <section class="panel workflow-section">
+          <div>
+            <p class="eyebrow">Why teams use it</p>
+            <h2>Less time decoding tickets. More time shipping.</h2>
+          </div>
+          <div class="workflow-list">
+            <div>
+              <span class="step-index">01</span>
+              <h3>Open the Jira ticket</h3>
+              <p>Touchdown reads the story and compares it with your checked-out codebase.</p>
+            </div>
+            <div>
+              <span class="step-index">02</span>
+              <h3>Inspect impact</h3>
+              <p>Review suggested files, dependencies, risky areas, and missing acceptance details.</p>
+            </div>
+            <div>
+              <span class="step-index">03</span>
+              <h3>Launch implementation</h3>
+              <p>Start with a refined prompt tailored for GitHub Copilot and your current branch context.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel callout">
+          <div>
+            <p class="eyebrow">Ready to try it</p>
+            <h2>Install Touchdown and start landing tickets cleanly.</h2>
+          </div>
+          <a class="button button-primary" href="download.html">Go to Download</a>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>Touchdown helps engineers understand Jira work in code terms.</p>
+        <div>
+          <a href="download.html">Download</a>
+          <a href="terms.html">Terms</a>
+          <a href="privacy.html">Privacy</a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Download Touchdown</title>
+    <meta
+      name="description"
+      content="Download Touchdown for macOS or Windows and start turning Jira tickets into sharper implementation plans."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">T</span>
+          <span>Touchdown</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="download.html" aria-current="page">Download</a>
+          <a href="terms.html">TOS</a>
+          <a href="privacy.html">PP</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="panel page-intro">
+          <p class="eyebrow">Download</p>
+          <h1>Choose your landing strip.</h1>
+          <p>
+            Install Touchdown locally and connect your Jira workflow to the code
+            you already have checked out.
+          </p>
+        </section>
+
+        <section class="download-grid">
+          <article class="panel download-card">
+            <p class="platform-tag">macOS</p>
+            <h2>Touchdown for Apple Silicon</h2>
+            <p>Optimized for modern macOS development setups.</p>
+            <a class="button button-primary" href="#">Download .dmg</a>
+            <p class="download-note">Version 1.0.0 · macOS 13+</p>
+          </article>
+
+          <article class="panel download-card">
+            <p class="platform-tag">Windows</p>
+            <h2>Touchdown for Windows</h2>
+            <p>For teams building across enterprise and local environments.</p>
+            <a class="button button-primary" href="#">Download .exe</a>
+            <p class="download-note">Version 1.0.0 · Windows 11+</p>
+          </article>
+        </section>
+
+        <section class="panel requirements-panel">
+          <h2>Before you install</h2>
+          <ul class="bullet-list">
+            <li>A local clone of the repository you want Touchdown to inspect.</li>
+            <li>Access to the relevant Jira project or issue URLs.</li>
+            <li>GitHub Copilot available in your editor for prompt handoff.</li>
+          </ul>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>Touchdown helps engineers understand Jira work in code terms.</p>
+        <div>
+          <a href="index.html">Home</a>
+          <a href="terms.html">Terms</a>
+          <a href="privacy.html">Privacy</a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
